@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Katie’s Christmas Wishlist</title>
+<meta name="description" content="Take a peek at what’s on Katie’s Christmas list this year.">
+<meta name="theme-color" content="#366643">
+<link rel="canonical" href="https://kireland3517.github.io/katie-wishlist/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Katie’s Christmas Wishlist">
+<meta property="og:description" content="Take a peek at what’s on Katie’s Christmas list this year.">
+<meta property="og:url" content="https://kireland3517.github.io/katie-wishlist/">
+<meta property="og:image" content="https://kireland3517.github.io/katie-wishlist/preview.jpg">
+<meta property="og:image:secure_url" content="https://kireland3517.github.io/katie-wishlist/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Katie’s Christmas Wishlist: a tree-shaped collage of six gift ideas">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+  html { background: #264830; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(#366643, #2f5d3c 25%, #2d5739 50%, #275032 75%, #264830);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .collage { display: block; line-height: 0; }
+  /* Sized by width and height together so the whole collage and the button share one screen. */
+  .collage img {
+    width: auto;
+    height: auto;
+    max-width: 100vw;
+    max-height: calc(100vh - 88px);
+    max-height: calc(100svh - 88px - env(safe-area-inset-bottom));
+    /* Soften only the outer few pixels (plain background) so no box edge shows. */
+    -webkit-mask-image: linear-gradient(transparent, #000 14px, #000 calc(100% - 14px), transparent),
+                        linear-gradient(90deg, transparent, #000 10px, #000 calc(100% - 10px), transparent);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(transparent, #000 14px, #000 calc(100% - 14px), transparent),
+                linear-gradient(90deg, transparent, #000 10px, #000 calc(100% - 10px), transparent);
+    mask-composite: intersect;
+  }
+  .button {
+    display: inline-block;
+    margin: 12px 16px calc(20px + env(safe-area-inset-bottom));
+    padding: 16px 32px;
+    border-radius: 999px;
+    background: #f7efd8;
+    color: #1f4029;
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgb(0 0 0 / .25);
+  }
+  .button:hover { background: #fff8e6; }
+  a:focus-visible { outline: 3px solid #f4cf6a; outline-offset: 3px; }
+  .collage:focus-visible { outline-offset: -3px; }
+</style>
+</head>
+<body>
+  <a class="collage" href="https://giftlist.com/l/1MWs2w3hXa">
+    <img src="wishlist.webp" width="962" height="1669"
+         alt="Katie’s Christmas Wishlist on GiftList: IKEA, Torrid, Instacart and Amazon gift cards, car cleaning supplies and a cat window screen">
+  </a>
+  <a class="button" href="https://giftlist.com/l/1MWs2w3hXa">View My Wishlist</a>
+</body>
+</html>
